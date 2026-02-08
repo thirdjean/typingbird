@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Kiwi bird body - relaxed -->
+  <ellipse cx="100" cy="132" rx="55" ry="50" fill="#8B6914"/>
+  <ellipse cx="100" cy="142" rx="35" ry="35" fill="#A0822A"/>
+  <!-- Head - tilted up, thinking -->
+  <circle cx="98" cy="82" r="30" fill="#7A5C10"/>
+  <!-- Eye - looking up, thinking -->
+  <circle cx="110" cy="74" r="6" fill="white"/>
+  <circle cx="111" cy="72" r="3" fill="#3d3833"/>
+  <!-- Eyebrow raised -->
+  <line x1="105" y1="66" x2="118" y2="64" stroke="#5a4a10" stroke-width="2" stroke-linecap="round"/>
+  <!-- Beak - slightly up -->
+  <path d="M 128 78 Q 165 70 170 68" stroke="#D4874D" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- Thinking dots -->
+  <circle cx="155" cy="55" r="3" fill="#D4874D" opacity="0.6"/>
+  <circle cx="165" cy="45" r="4" fill="#D4874D" opacity="0.4"/>
+  <circle cx="172" cy="32" r="5" fill="#D4874D" opacity="0.3"/>
+  <!-- Feet -->
+  <line x1="85" y1="177" x2="80" y2="195" stroke="#D4874D" stroke-width="4" stroke-linecap="round"/>
+  <line x1="115" y1="177" x2="120" y2="195" stroke="#D4874D" stroke-width="4" stroke-linecap="round"/>
+  <!-- Typewriter -->
+  <rect x="20" y="185" width="160" height="12" rx="3" fill="#6b6159"/>
+  <rect x="30" y="178" width="140" height="10" rx="2" fill="#8a7d72"/>
+  <!-- Paper -->
+  <rect x="60" y="160" width="80" height="22" rx="1" fill="#fef9f0" stroke="#ccc" stroke-width="0.5"/>
+  <line x1="70" y1="168" x2="130" y2="168" stroke="#ccc" stroke-width="1"/>
+  <line x1="70" y1="174" x2="130" y2="174" stroke="#ccc" stroke-width="1"/>
+</svg>

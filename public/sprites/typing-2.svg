@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Kiwi bird body -->
+  <ellipse cx="100" cy="130" rx="55" ry="50" fill="#8B6914"/>
+  <ellipse cx="100" cy="140" rx="35" ry="35" fill="#A0822A"/>
+  <!-- Head - centered, looking at paper -->
+  <circle cx="100" cy="78" r="30" fill="#7A5C10"/>
+  <!-- Eye -->
+  <circle cx="112" cy="73" r="6" fill="white"/>
+  <circle cx="114" cy="72" r="3" fill="#3d3833"/>
+  <!-- Beak - pointing forward -->
+  <path d="M 130 78 Q 155 85 150 90" stroke="#D4874D" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- Feet -->
+  <line x1="85" y1="175" x2="80" y2="195" stroke="#D4874D" stroke-width="4" stroke-linecap="round"/>
+  <line x1="115" y1="175" x2="120" y2="195" stroke="#D4874D" stroke-width="4" stroke-linecap="round"/>
+  <!-- Typewriter -->
+  <rect x="20" y="185" width="160" height="12" rx="3" fill="#6b6159"/>
+  <rect x="30" y="178" width="140" height="10" rx="2" fill="#8a7d72"/>
+  <!-- Key press indicator center -->
+  <rect x="95" y="179" width="8" height="6" rx="1" fill="#D4874D"/>
+  <!-- Paper -->
+  <rect x="60" y="158" width="80" height="24" rx="1" fill="#fef9f0" stroke="#ccc" stroke-width="0.5"/>
+  <line x1="70" y1="166" x2="130" y2="166" stroke="#ccc" stroke-width="1"/>
+  <line x1="70" y1="172" x2="130" y2="172" stroke="#ccc" stroke-width="1"/>
+  <line x1="70" y1="178" x2="100" y2="178" stroke="#ccc" stroke-width="1"/>
+</svg>
